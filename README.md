@@ -1,27 +1,30 @@
-# 💫 About Me:
-- 💼 **Career Goal:** Become a **Solutions Architect** and backend developer specializing in **cloud-native and distributed backend systems**.  <br>- ☁️ **Cloud Expertise:** AWS (S3, EC2, Lambda, CloudFormation, IAM, DynamoDB, RDS, ECS, CloudFront, and Glacier).  <br>- 💻 **Backend Stack:** Django, Flask, REST APIs, PostgreSQL, and MongoDB.  <br>- ⚙️ **Frontend Familiarity:** React.js, Next.js, Tailwind CSS (for integration and end-to-end fullstack apps).  <br>- 🧩 **Core Strengths:** System design, API architecture, cost-efficient cloud deployments, and problem-solving.  <br>- 🎯 **Focus Areas:** Scalability, reliability, automation, and serverless design.  <br>- 🧾 **Certification:** AWS Certified Cloud Practitioner (CCP).  Moringa Full-Stack software development
+# Muhammad Hassan Saggaf
 
+Founder of **[Shunli Solutions](https://shunlisolutions.com)** — managed ERPNext for Kenyan SMEs. We set up and run the system — accounting, inventory, POS — with KRA eTIMS invoicing and M-Pesa payments built in. Invoices are signed and transmitted to KRA's eTIMS from inside the system, M-Pesa payments post against the right invoice, and you don't hire an IT team to make it happen. You run your business; we run your technology.
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/muhammad-saggaf-736259303/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:muhammadsaggaf2004@gmail.com) 
+## What I've built
 
-# 💻 Tech Stack:
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![DjangoREST](https://img.shields.io/badge/DJANGO-REST-ff1709?style=for-the-badge&logo=django&logoColor=white&color=ff1709&labelColor=gray) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![AmazonDynamoDB](https://img.shields.io/badge/Amazon%20DynamoDB-4053D6?style=for-the-badge&logo=Amazon%20DynamoDB&logoColor=white) ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=MuhammadHassanSaggaf&theme=nightowl&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=MuhammadHassanSaggaf&theme=nightowl&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=MuhammadHassanSaggaf&theme=nightowl&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+- **KRA eTIMS (OSCU) integration for ERPNext** — a Frappe app I built that connects a business's own ERPNext straight to KRA's eTIMS, with no third-party service in between holding its tax data. Passed all 23 test cases in KRA's GavaConnect conformance suite. Closed source; walkthrough on a scheduled call, booked through the site.
+- **Managed ERPNext hosting** — each business runs on its own database and subdomain, set up the same proven way every time, so the same checks are done for every client and nothing is left to memory. Off-site backups every six hours, held with a separate provider, with a documented restore and rollback procedure.
+- **M-Pesa payments** — paid from the invoice or the POS till, posted back against the originating invoice.
+- **Custom Frappe apps on top of ERPNext** — when a business's way of working falls outside what ERPNext does out of the box, I build the missing piece. One such app is finished; two more are in development.
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=MuhammadHassanSaggaf&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+## How it's run
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
+Servers are hosted in Europe, behind a content-delivery network and web application firewall. Client systems are isolated from one another, and the environment is rebuilt from a written, version-controlled definition rather than by hand, so recovery is a repeatable procedure. Application versions are pinned to exact commits; a client's system does not change underneath the client without a release, no release ships without review and explicit sign-off, and every one can be rolled back. Every production change is backed up first and checked afterwards. Provider, stack and architecture details are shared on a call, not on a public page.
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=MuhammadHassanSaggaf&limit=5&theme=tokyonight&combine_all_yearly_contributions=true)
+Shunli Solutions Ltd is a registered Kenyan private company.
 
----
-[![](https://visitcount.itsvg.in/api?id=MuhammadHassanSaggaf&icon=2&color=6)](https://visitcount.itsvg.in)
+## How I work
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+I'm Shunli's architect and its engineer: I design the systems, build the integrations, and run the hosting. Plans are written down before work starts. When something breaks in production, the fix ships with a written rule, kept in the repo next to the code, so the same failure doesn't come back. The aim is work good enough that the next client comes by referral.
+
+## Background
+
+Trained at Moringa School before starting Shunli. Public repos here are learning projects and upstream forks I've evaluated; Shunli's production code is private.
+
+## Contact
+
+Contact form at [shunlisolutions.com/contact/](https://shunlisolutions.com/contact/) · [LinkedIn](https://www.linkedin.com/in/muhammad-saggaf-736259303/)
+
+The service is delivered remotely — anywhere in Kenya, and available to businesses across East Africa.
